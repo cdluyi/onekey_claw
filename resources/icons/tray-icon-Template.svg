@@ -1,0 +1,17 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="512" height="512" rx="100" fill="#1A1C1E"/>
+    <rect x="136" y="320" width="240" height="40" rx="8" fill="#2F3542" stroke="#57606F" stroke-width="4"/>
+    <rect x="136" y="370" width="240" height="40" rx="8" fill="#2F3542" stroke="#57606F" stroke-width="4"/>
+    <circle cx="160" cy="340" r="5" fill="#7BED9F"/>
+    <circle cx="180" cy="340" r="5" fill="#7BED9F"/>
+    <circle cx="160" cy="390" r="5" fill="#FF6B6B"/>
+    <g transform="translate(256, 240)">
+        <circle cx="0" cy="0" r="110" fill="#FF4757"/>
+        <path d="M-50 -90 Q-70 -130 -100 -110" stroke="#FF4757" stroke-width="12" stroke-linecap="round" fill="none"/>
+        <path d="M50 -90 Q70 -130 100 -110" stroke="#FF4757" stroke-width="12" stroke-linecap="round" fill="none"/>
+        <ellipse cx="-120" cy="10" rx="35" ry="45" fill="#FF4757" transform="rotate(-20 -120 10)"/>
+        <ellipse cx="120" cy="10" rx="35" ry="45" fill="#FF4757" transform="rotate(20 120 10)"/>
+        <g transform="translate(-40, -20)"><circle cx="0" cy="0" r="18" fill="#2F3542"/><circle cx="0" cy="0" r="8" fill="#7BED9F"/></g>
+        <g transform="translate(40, -20)"><circle cx="0" cy="0" r="18" fill="#2F3542"/><circle cx="0" cy="0" r="8" fill="#7BED9F"/></g>
+    </g>
+</svg>
